@@ -1,0 +1,18 @@
+{
+  "tasks": [
+    {
+      "id": "1765230881135",
+      "title": "Probar API",
+      "description": "Test inicial",
+      "priority": "Alta",
+      "completed": true
+    },
+    {
+      "id": "1765232089484",
+      "title": "Testing Front",
+      "description": "Haciendo pruebas con el frontend",
+      "priority": "Media",
+      "completed": true
+    }
+  ]
+}
